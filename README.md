@@ -11,8 +11,6 @@ Currently at **AtliQ Technologies**, engineering CNN-based quality assurance sys
 - Building CNN-based fruit detection for warehouse QA
 - Developing RAG agents for healthcare data using LangChain + ChromaDB
 - Researching computational approaches to Sanskrit texts ([see my Mahābhārata project](https://github.com/vi5hnuiyengar/mahabharata-role-aware-narrative-networks))
-- Writing a novel on *parakāya praveśam* (transmigration of consciousness)
-
 ---
 
 ### Tech Stack
@@ -62,4 +60,5 @@ I'm open to roles applying AI/ML to complex problems—especially those bridging
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vi5hnuiyengar/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vi5.iyengar@gmail.com)
+
 
